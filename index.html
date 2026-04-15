@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anchor Chain Self-Build Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Anchor Chain Self-Build Tracker</h1>
+      <p>Use the 12 production stages as a man-building sequence.</p>
+
+      <section class="accountability-panel">
+        <h2>Tonight Accountability</h2>
+
+        <label for="tonight-objective"><strong>Tonight's Objective</strong></label>
+        <textarea
+          id="tonight-objective"
+          rows="3"
+          placeholder="Write the one thing that must be advanced tonight..."
+        ></textarea>
+
+        <div class="accountability-row">
+          <label>
+            <input type="checkbox" id="work-block-done" />
+            Completed one focused work block
+          </label>
+        </div>
+
+        <div class="accountability-row">
+          <label>
+            <input type="checkbox" id="night-review-done" />
+            Recorded what was actually done before ending
+          </label>
+        </div>
+
+        <button id="save-accountability-btn">Save Tonight's Accountability</button>
+        <p id="accountability-status">Nothing saved yet.</p>
+      </section>
+
+      <div class="progress-section">
+        <p><strong>Overall Progress:</strong> <span id="progress-text">0%</span></p>
+        <p><strong>Stage Count:</strong> <span id="stage-count-text">0 of 0 complete</span></p>
+        <div class="progress-bar">
+          <div id="progress-fill"></div>
+        </div>
+        <button id="reset-btn">Reset Progress</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="stages-panel">
+        <h2>Production Stages</h2>
+
+        <div class="search-row">
+          <input
+            type="text"
+            id="stage-search"
+            placeholder="Search stages..."
+          />
+          <button id="clear-search-btn">Clear</button>
+          <button id="open-first-btn">Open First</button>
+        </div>
+
+        <p id="search-results-text">0 stages shown</p>
+
+        <ul id="stages-list"></ul>
+      </section>
+
+      <section class="details-panel">
+        <h2>Stage Details</h2>
+        <p>Select a stage to view its self-build meaning.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
